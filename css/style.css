@@ -1,0 +1,849 @@
+/*
+    
+
+*/
+
+/*
+	==========Index==========
+	01) Import Section
+	02) Variable Section
+	03) Global CSS
+	04) Header Section
+	05) Hero Section
+	06) About Us Section
+	07) Practice Area Section
+	08) Lawyers Section
+	09) Clients Section 
+	10) Publication Section
+	11) FAQ Section
+	12) Contact Section
+	13) Footer Section
+	========================
+*/
+
+/*==========01) Import Section Start==========*/
+@import url('../css/fonts.css');
+/*==========01) Import Section End==========*/
+
+/*==========02) Variable Section Start==========*/
+:root{
+
+	/*Theme Colors*/
+	--text-gray:#1358a2;
+	--text-light:#3b0000da;
+	--bg-color:#e80909;
+	--white:#ffffff;
+	--mid-night: #111515;
+
+	/*Gradient Color*/
+	--sky:linear-gradient(120deg,#a1c4fd 0%, #c2e9fb 100%);
+
+	--shadow-color:0px 10px 30px rgba(118,85,225,0.3);
+	--box-shadow: 0px 10px 30px rgba(57,56,61,0.205);
+
+	/*=========Font Family==========*/
+
+	/* Abel */
+	--Abel:'Abel', cursive;
+
+	/* Alegreya */
+	--Alegreya:'Alegreya', cursive;
+	
+	/* Inconsolata */
+	--Inconsolata:'Inconsolata', cursive;
+	
+	/* Josefin */
+	--Josefin:'Josefin', cursive;
+
+	/* Lexend */
+	--Lexend:'Lexend', cursive;
+
+}
+/*==========02) Variable Section End==========*/
+
+
+/*==========03) Global CSS Section Start=========*/
+section{
+	padding: 100px 0;
+}
+.img-center{
+	display: block;
+	margin:2 ;
+}
+.no-padding{
+	padding: 0;
+}
+h1{
+	font-family: var(--Josefin);
+	font-size: 2.5rem;
+}
+h2{
+	font-family:var(--Lexend);
+	font-size: 2rem;
+}
+h3{
+	font-family: var(--Abel);
+	font-size: 1.5rem;
+}
+p{
+	font-family: var(--Abel);
+	font-size: 16px;
+	line-height: 30px;
+}
+h5 {
+	font-size: 22px;
+	font-weight: 500;
+	font-family: 'Raleway', sans-serif;
+}
+h6{
+	font-weight: 700;
+	font-family: 'Varela Round', sans-serif;
+}
+label{
+	font-family: var(--Alegreya);
+}
+.btn-custom{
+	display: block;
+	margin: 0 auto;
+	padding: 6px 20px;
+	background-color: #e8bf5d;
+	border: none;
+	color: #111;
+}
+.btn-custom:hover {
+	background-color:#111 ;
+	color:#e8bf5d ;
+}
+.btn:active,
+.btn:focus{
+	outline:none !important;
+	box-shadow: none;
+}
+.form-control:focus{
+	border-color: #80bdff;
+	box-shadow: none !important
+}
+.navbar_fixed{
+	position: fixed;
+	width: 100%;
+	top: -1px;
+	left: 0;
+	right: 0;
+	background: #ffffff;
+	box-shadow: var(--box-shadow);
+	z-index: 999;
+	transition: all 1s ease;
+	padding: 0.5rem 1rem;
+}
+/*==========03) Global CSS Section End=========*/
+/* Increase base font size for better readability */
+html {
+  font-size: auto ; /* Adjust as needed */
+}
+
+@media (max-width: 800px) {
+  html {
+    font-size: auto ; /* Slightly smaller on mobile */
+  }
+}
+
+/* Remove horizontal overflow */
+body {
+  overflow-x: hidden;
+}
+/*==========04) Header Section Start==========*/
+header .navbar-brand{
+	position: relative;
+}
+header .navbar-brand img{
+	width: 18%;
+}
+header .navbar-brand span {
+	width: 30px;
+	height: 60x;
+	background: #ffffff;
+	position: absolute;
+	bottom: 10px;
+	border-radius: 100%;
+	right: 110px;
+}
+header ul li a{
+	padding: 10px;
+	color: #000000;
+	text-transform: uppercase;
+	font-family: var(--);
+	font-weight: 600;
+}
+header ul li a:hover{
+	border-bottom: 2px solid #f7f7f6;
+	cursor: pointer;
+}
+header ul li a.active{
+	color: #010100 !important;
+	border-bottom: 2px solid #020202;
+}
+.navbar-nav {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.navbar-nav .nav-link {
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 8px 16px;
+  border-radius: 24px;
+  background: linear-gradient(90deg, #d32f2f 0%, #000 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  transition: background 0.3s, box-shadow 0.3s, color 0.3s;
+  text-align: center;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  background: linear-gradient(90deg, #000 0%, #d32f2f 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  box-shadow: 0 2px 12px rgba(211,47,47,0.15);
+  text-decoration: none;
+  outline: none;
+}
+/*==========04) Header Section End==========*/
+
+/*==========05) Hero Section Start==========*/
+/* Hero Section with background image and cloud effect */
+#hero {
+  background: url('../img/judges-gavel-book-wooden-table-law-justice-concept-background.jpg') center center/cover no-repeat;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  padding: 70px 0 40px 0;
+}
+
+.hero-cloud {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 48px;
+  box-shadow: 0 8px 32px rgba(207, 0, 0, 0.18);
+  padding: 24px 36px;
+  max-width: 100%;
+  margin: 0 auto;
+  width: fit-content;
+}
+
+.hero-gradient-title {
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin: 0;
+  background: linear-gradient(90deg, #ffffff 10%, #ffffff 50%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  letter-spacing: 3px;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 90vw;
+  text-shadow: 0 4px 24px rgba(211,47,47,0.10);
+}
+
+@media (max-width: 991px) {
+  #hero { min-height: 180px; padding: 40px 0 20px 0; }
+  .hero-cloud { padding: 16px 12px; }
+  .hero-gradient-title { font-size: 1.5rem; letter-spacing: 2px; }
+}
+@media (max-width: 575px) {
+  #hero { min-height: 100px; padding: 10px 0 10px 0; }
+  .hero-cloud { padding: 8px 4px; border-radius: 24px; }
+  .hero-gradient-title { font-size: 1rem; letter-spacing: 1px; }
+}
+/*==========05) Hero Section End==========*/
+/* Attractive red-black gradient navbar links, centered, with modern font */
+
+
+/*==========06) About Us Section Start==========*/
+.about-heading, 
+.lawyers-heading, 
+.publication-heading {
+
+	background-size: 20% 100%;
+	border-left: 2px solid #e8bf5d;
+	padding: 0 20px;
+}
+
+/* Attractive, bold, dark "cloud" style for About Us History section */
+#about-us h5 {
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(90deg, #232526 0%, #414345 100%);
+  padding: 10px 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.13);
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  letter-spacing: 2px;
+}
+
+#about-us h6 {
+  font-family: 'Josefin', Arial, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #d32f2f;
+  background: #181818;
+  padding: 6px 18px;
+  border-radius: 16px;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+  letter-spacing: 1px;
+}
+
+#about-us p {
+  font-family: 'Abel', Arial, sans-serif;
+  font-size: 1.08rem;
+  color: #222;
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  line-height: 1.7;
+}
+
+@media (max-width: 767px) {
+  #about-us h5 { font-size: 1.15rem; padding: 8px 14px; }
+  #about-us h6 { font-size: 1rem; padding: 5px 10px; }
+  #about-us p { font-size: 0.98rem; padding: 10px 8px; }
+}
+/*==========06) About Us Section End==========*/
+
+/*==========07) Practice Area Section Start==========*/
+#practice-area, 
+#clients,
+#faq{
+}
+/* Practice Area Section */
+#practice-area {
+  background: #181818;
+  padding: 70px 0 60px 0;
+}
+
+.practice-heading {
+  margin-bottom: 2.5rem;
+}
+
+.practice-gradient-title {
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #fff 0%, #d32f2f 40%, #000 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 24px rgba(211,47,47,0.15), 0 1px 0 #fff;
+  margin-bottom: 1rem;
+}
+
+.practice-desc {
+  color: #eee;
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+}
+
+.row.gy-4.gx-4.mt-4 {
+  margin-left: -12px;
+  margin-right: -12px;
+}
+
+.practice-card {
+  background: linear-gradient(120deg, #232526 0%, #414345 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.13);
+  padding: 28px 24px;
+  margin-bottom: 0;
+  color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.practice-card h3 {
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+  letter-spacing: 1px;
+  color: #e8bf5d;
+}
+
+.practice-card p {
+  font-family: 'Abel', Arial, sans-serif;
+  font-size: 1.05rem;
+  color: #fff;
+  margin-bottom: 0;
+}
+
+.practice-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(211,47,47,0.18);
+}
+
+/* Responsive grid fix for cards */
+@media (max-width: 991px) {
+  .practice-gradient-title { font-size: 2rem; }
+  .practice-card { padding: 18px 12px; min-height: 140px; }
+  .row.gy-4.gx-4.mt-4 { margin-left: -6px; margin-right: -6px; }
+}
+@media (max-width: 767px) {
+  .practice-card { min-height: 120px; }
+}
+@media (max-width: 575px) {
+  .practice-gradient-title { font-size: 1.2rem; }
+  .practice-card { padding: 12px 8px; min-height: 100px; }
+  .row.gy-4.gx-4.mt-4 { margin-left: 0; margin-right: 0; }
+}
+
+/* Ensure all cards in a row are the same height */
+.row.gy-4.gx-4.mt-4 > [class^="col-"] {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+/*==========07) Practice Area Section End==========*/
+
+/*==========08) Lawyers Section Start==========*/
+#lawyers .card{
+	transition: all 0.7s ease;
+}
+#lawyers .card:hover{
+	cursor: pointer;
+	box-shadow: var(--box-shadow);
+	transform: scale(1.1);
+}
+#lawyers .card-body{
+	padding: 5px;
+}
+#lawyers .card-body p{
+	margin-bottom: 5px;
+}
+/*==========08) Lawyers Section End==========*/
+
+/*==========09) Clients Section Start==========*/
+#clients {
+  background: #e17575;
+  padding: 70px 0 60px 0;
+}
+
+.clients-heading {
+  margin-bottom: 2.5rem;
+}
+
+.clients-gradient-title {
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #000000 0%, #000000 40%, #000 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 24px rgba(179, 13, 13, 0.662), 0 1px 0 #000000;
+  margin-bottom: 1rem;
+}
+
+#clients .clients-img {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18), 0 0 10px 15px #000000;
+  border-radius: 18px;
+  background: #eff1f2;
+  padding: 12px;
+  margin-bottom: 24px;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+#clients .clients-img:hover {
+  box-shadow: 0 16px 48px rgba(211,47,47,0.28), 0 0 0 8px #fffffe;
+  transform: scale(1.04);
+}
+
+#clients .owl-theme .owl-dots .owl-dot.active span,
+#clients .owl-theme .owl-dots .owl-dot:hover span {
+  background: #e8bf5d !important;
+  border: 2px solid #d32f2f;
+
+  .client-feedback {
+  color: #030303;
+  font-size: 1.05rem;
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-weight: 600;
+  background: rgba(24,24,24,0.85);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-top: 16px;
+  box-shadow: 0 2px 8px rgba(211,47,47,0.10);
+  min-height: 70px;
+}
+}
+/*==========09) Clients Section End==========*/
+/*==========11) FAQ Section Start==========*/
+/* FAQ Section Styles */
+#faq {
+  background: #181818;
+  padding: 70px 0 60px 0;
+}
+
+.faq-heading {
+  margin-bottom: 2.5rem;
+}
+
+.faq-gradient-title {
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #fff 0%, #d32f2f 40%, #000 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 24px rgba(211,47,47,0.15), 0 1px 0 #fff;
+  margin-bottom: 1rem;
+}
+
+.faq-desc {
+  color: #eee;
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+}
+
+.faq-list {
+  background: #232526;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(211,47,47,0.13);
+  padding: 32px 24px;
+}
+
+.faq-item + .faq-item {
+  margin-top: 2rem;
+}
+
+.faq-question {
+  font-family: 'Lexend', Arial, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #e8bf5d;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+.faq-answer {
+  color: #fff;
+  font-size: 1.05rem;
+  font-family: 'Abel', Arial, sans-serif;
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+@media (max-width: 991px) {
+  .faq-gradient-title { font-size: 2rem; }
+  .faq-list { padding: 18px 8px; }
+}
+@media (max-width: 575px) {
+  .faq-gradient-title { font-size: 1.2rem; }
+  .faq-list { padding: 10px 4px; }
+  .faq-question { font-size: 1rem; }
+  .faq-answer { font-size: 0.98rem; }
+}
+/*==========11) FAQ Section End=========*/
+
+/*==========12) Contact Section Start==========*/
+#contact {
+  background: #181818;
+  padding: 70px 0 60px 0;
+}
+
+.contact-heading {
+  margin-bottom: 2.5rem;
+}
+
+.contact-gradient-title {
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #fff 0%, #d32f2f 40%, #000 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 24px rgba(211,47,47,0.15), 0 1px 0 #fff;
+  margin-bottom: 1rem;
+}
+
+#contact p {
+  color: #eee;
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+}
+
+.contact-form-modern {
+  background: #232526;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(211,47,47,0.13);
+  padding: 32px 24px;
+}
+
+#contact .form-control {
+  background: #181818;
+  color: #fff;
+  border: 1.5px solid #e8bf5d;
+  border-radius: 12px;
+  font-size: 1.08rem;
+  margin-bottom: 1rem;
+  padding: 14px 16px;
+  transition: border 0.2s;
+}
+
+#contact .form-control:focus {
+  border: 1.5px solid #d32f2f;
+  background: #232526;
+  color: #fff;
+  box-shadow: 0 0 0 2px #d32f2f33;
+}
+
+#contact .btn-primary {
+  background: linear-gradient(90deg, #d32f2f 0%, #e8bf5d 100%);
+  border: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 12px;
+  padding: 12px 0;
+  transition: background 0.2s;
+}
+
+#contact .btn-primary:hover {
+  background: linear-gradient(90deg, #e8bf5d 0%, #d32f2f 100%);
+  color: #232526;
+}
+
+@media (max-width: 991px) {
+  .contact-gradient-title { font-size: 2rem; }
+  .contact-form-modern { padding: 18px 8px; }
+}
+@media (max-width: 575px) {
+  .contact-gradient-title { font-size: 1.2rem; }
+  .contact-form-modern { padding: 10px 4px; }
+  #contact .form-control { font-size: 0.98rem; padding: 10px 8px; }
+}
+.contact-toast {
+  display: none;
+  position: fixed;
+  top: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 280px;
+  max-width: 90vw;
+  z-index: 9999;
+  background: linear-gradient(90deg, #fff 0%, #e8bf5d 40%, #d32f2f 100%);
+  color: #181818;
+  font-family: 'Lexend', 'Josefin', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(211,47,47,0.18);
+  padding: 18px 32px;
+  text-align: center;
+  letter-spacing: 1px;
+  opacity: 0.98;
+  transition: opacity 0.3s;
+}
+.contact-toast.toast-success {
+  background: linear-gradient(90deg, #e8bf5d 0%, #fff 40%, #d32f2f 100%);
+  color: #181818;
+}
+.contact-toast.toast-error {
+  background: linear-gradient(90deg, #d32f2f 0%, #e8bf5d 100%);
+  color: #fff;
+}
+/*==========12) Contact Section End========*/
+
+/* Contact Section Background */
+.contact-section {
+  background: linear-gradient(135deg, #f8f9fa, #eef2f7);
+  padding: 60px 20px;
+}
+
+/* Address Box */
+.contact-address-box {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #2c3e50;
+  background: #ffffff;
+  border-left: 6px solid #e8bf5d;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.contact-address-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Address Title */
+.contact-address-box .address-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+  border-bottom: 2px solid #e8bf5d;
+  display: inline-block;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
+}
+
+/* Address Lines */
+.contact-address-box .address-line {
+  margin-bottom: 12px;
+  font-size: 15px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.contact-address-box .address-line i {
+  width: 22px;
+  margin-right: 8px;
+  font-size: 16px;
+  color: #e8bf5d;
+}
+
+/* Links (phone/email) */
+.contact-address-box a {
+  color: #2c3e50;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.contact-address-box a:hover {
+  color: #e8bf5d;
+  text-decoration: underline;
+}
+
+/* Map Box */
+.contact-map {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.contact-map:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  border-radius: 12px;
+  border: none;
+}
+
+
+
+
+
+/*==========13) Footer Section Start==========*/
+/*==========13) Footer Section End==========*/
+
+
+/*=========Media Query Start========*/
+@media (max-width: 991px){
+	#hero .hero-content .offset-md-2{
+		margin: 0 auto;
+	}
+}
+@media ( max-width: 767px){
+	#hero .hero{
+		background-size: contain;
+	}
+	#hero .hero-heading {
+		color: #111111 !important;
+	}
+	#about-us .expertise{
+		margin-top: 25px;
+	}
+	#lawyers .downteam{
+		margin-top: 15px;
+	}
+	#clients .clients{
+		margin-right: 145px;
+		margin-bottom: 15px;
+	}
+	#publications .pbl{
+		margin-top: 15px;
+	}
+	#publications .publication-card{
+		width: 70%;
+		display: block;
+		margin: 0 auto;
+	}
+	#contact .map-frame{
+		margin-left: 135px;
+		margin-top: 20px;
+	}
+}
+
+@media ( max-width: 575px){
+	#lawyers .card {
+	margin:10px auto;
+	width: 60%;
+	}
+	#clients .clients{
+		width: 60%;
+		margin: 0 auto;
+	}
+	#publications .card-footer{
+		padding: 0;
+	}
+	#contact iframe {
+		display: none;
+	}
+	#contact .map-frame {
+		margin: 0 auto;
+		width: 60%;
+	}
+	#contact .map{
+		margin-top: 20px;
+	}
+	
+}
+
+@media (max-width: 380px){
+	header .navbar-brand{
+		text-align:center;
+	}
+	header .navbar-toggler{
+		margin: 0 auto;
+	}
+}
+/*==========Media Query End==========*/
